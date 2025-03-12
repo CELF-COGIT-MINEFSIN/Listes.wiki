@@ -1,0 +1,10 @@
+* LISTE 19 Termes présentés
+  * [[logiciel embarqué|logiciel_embarqué]]
+  * [[réalité augmentée|réalité_augmentée]]
+  * [[mode loquace|mode_loquace]]
+  * [[numérasse (ou numérasserie)|numérasse]]
+  * [[confidentialité différentielle|confidentialité_différentielle]]
+  * [[hypercentre de données|hypercentre_de_données]]
+** Domaine de l’intelligence artificielle générative
+  * [[augmentation de données|augmentation_de_données]]
+  * [[génération augmentée de recherche d’information|génération_augmentée_de_recherche_d_information]]

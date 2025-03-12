@@ -1,0 +1,18 @@
+* réalité augmentée
+*** Domaine : INFORMATIQUE
+
+*** Définition
+Superposition en temps réel, sur un terminal, d’un objet de synthèse à un
+environnement réel avec lesquels l'utilisateur peut interagir.
+
+*** Note
+  1. La réalité augmentée s'applique aussi bien à la perception visuelle, comme dans l’intégration d'images de synthèse à un environnement réel, qu'à la perception tactile, auditive ou olfactive.
+  2. Les objets de synthèse peuvent apporter des informations sur les éléments réels ou les masquer.
+  3. Le jeu vidéo, l'éducation, l'industrie et la médecine sont des exemples de domaines d'application de la réalité augmentée.
+
+*** Équivalent étranger
+  * /augmented reality/ (en), 
+  * /mixed reality/ (en), 
+  * /AR/ (en)
+
+*** Rapporteur : Patrice Fournier

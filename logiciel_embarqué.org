@@ -1,0 +1,19 @@
+* logiciel embarqué
+*** Domaine : INFORMATIQUE
+
+*** Définition
+Programme informatique intégré à un objet dont il perfectionne les
+fonctions ou auquel il en ajoute de nouvelles.
+
+*** Note
+
+*** Voir aussi
+
+*** Equivalent étranger
+  * /embedded software/ (en)
+
+*** Rapporteur : Jean-Marie Chauvet
+
+*** Commentaire
+Préciser la notion d’objet d’origine humaine, tant professionnel que
+grand public, civil ou militaire.
